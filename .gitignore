@@ -1,0 +1,4 @@
+dados/brutos/
+__pycache__/
+*.pyc
+.venv/

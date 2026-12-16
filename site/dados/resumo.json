@@ -1,0 +1,604 @@
+{
+ "atualizado_em": "2026-12-15",
+ "fonte": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/outorga_e_licenciamento/estacoes_smp.zip",
+ "ufs": {
+  "AC": {
+   "sites": 322,
+   "com5g": 196,
+   "operadoras": {
+    "CLARO": {
+     "sites": 117,
+     "com5g": 65
+    },
+    "TIM": {
+     "sites": 96,
+     "com5g": 55
+    },
+    "VIVO": {
+     "sites": 109,
+     "com5g": 76
+    }
+   }
+  },
+  "AL": {
+   "sites": 1407,
+   "com5g": 703,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 125,
+     "com5g": 120
+    },
+    "CLARO": {
+     "sites": 354,
+     "com5g": 187
+    },
+    "TIM": {
+     "sites": 375,
+     "com5g": 195
+    },
+    "VIVO": {
+     "sites": 553,
+     "com5g": 201
+    }
+   }
+  },
+  "AM": {
+   "sites": 1767,
+   "com5g": 1121,
+   "operadoras": {
+    "AMAZONIA 5G": {
+     "sites": 1,
+     "com5g": 1
+    },
+    "CLARO": {
+     "sites": 481,
+     "com5g": 328
+    },
+    "TIM": {
+     "sites": 620,
+     "com5g": 325
+    },
+    "VIVO": {
+     "sites": 665,
+     "com5g": 467
+    }
+   }
+  },
+  "AP": {
+   "sites": 363,
+   "com5g": 268,
+   "operadoras": {
+    "AMAZONIA 5G": {
+     "sites": 1,
+     "com5g": 1
+    },
+    "CLARO": {
+     "sites": 119,
+     "com5g": 88
+    },
+    "TIM": {
+     "sites": 118,
+     "com5g": 81
+    },
+    "VIVO": {
+     "sites": 125,
+     "com5g": 98
+    }
+   }
+  },
+  "BA": {
+   "sites": 6040,
+   "com5g": 2907,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 176,
+     "com5g": 167
+    },
+    "CLARO": {
+     "sites": 1911,
+     "com5g": 809
+    },
+    "TIM": {
+     "sites": 2076,
+     "com5g": 806
+    },
+    "VIVO": {
+     "sites": 1877,
+     "com5g": 1125
+    }
+   }
+  },
+  "CE": {
+   "sites": 5212,
+   "com5g": 2597,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 1283,
+     "com5g": 745
+    },
+    "CLARO": {
+     "sites": 915,
+     "com5g": 557
+    },
+    "TIM": {
+     "sites": 1051,
+     "com5g": 574
+    },
+    "VIVO": {
+     "sites": 1963,
+     "com5g": 721
+    }
+   }
+  },
+  "DF": {
+   "sites": 2382,
+   "com5g": 1851,
+   "operadoras": {
+    "CLARO": {
+     "sites": 724,
+     "com5g": 675
+    },
+    "TIM": {
+     "sites": 706,
+     "com5g": 556
+    },
+    "VIVO": {
+     "sites": 952,
+     "com5g": 620
+    }
+   }
+  },
+  "ES": {
+   "sites": 2974,
+   "com5g": 1473,
+   "operadoras": {
+    "CLARO": {
+     "sites": 649,
+     "com5g": 397
+    },
+    "IEZ! TELECOM": {
+     "sites": 1,
+     "com5g": 1
+    },
+    "TIM": {
+     "sites": 1048,
+     "com5g": 311
+    },
+    "VIVO": {
+     "sites": 1276,
+     "com5g": 764
+    }
+   }
+  },
+  "GO": {
+   "sites": 3774,
+   "com5g": 1978,
+   "operadoras": {
+    "ALGAR": {
+     "sites": 25,
+     "com5g": 6
+    },
+    "BRISANET": {
+     "sites": 19,
+     "com5g": 19
+    },
+    "CLARO": {
+     "sites": 1270,
+     "com5g": 658
+    },
+    "TIM": {
+     "sites": 1256,
+     "com5g": 561
+    },
+    "VIVO": {
+     "sites": 1204,
+     "com5g": 734
+    }
+   }
+  },
+  "MA": {
+   "sites": 2466,
+   "com5g": 1084,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 133,
+     "com5g": 130
+    },
+    "CLARO": {
+     "sites": 637,
+     "com5g": 281
+    },
+    "TIM": {
+     "sites": 721,
+     "com5g": 286
+    },
+    "VIVO": {
+     "sites": 975,
+     "com5g": 387
+    }
+   }
+  },
+  "MG": {
+   "sites": 12874,
+   "com5g": 4799,
+   "operadoras": {
+    "ALGAR": {
+     "sites": 634,
+     "com5g": 159
+    },
+    "CLARO": {
+     "sites": 3478,
+     "com5g": 1413
+    },
+    "IEZ! TELECOM": {
+     "sites": 39,
+     "com5g": 39
+    },
+    "TIM": {
+     "sites": 4365,
+     "com5g": 1481
+    },
+    "VIVO": {
+     "sites": 4358,
+     "com5g": 1707
+    }
+   }
+  },
+  "MS": {
+   "sites": 1581,
+   "com5g": 775,
+   "operadoras": {
+    "ALGAR": {
+     "sites": 9,
+     "com5g": 1
+    },
+    "BRISANET": {
+     "sites": 2,
+     "com5g": 2
+    },
+    "CLARO": {
+     "sites": 502,
+     "com5g": 254
+    },
+    "TIM": {
+     "sites": 534,
+     "com5g": 201
+    },
+    "VIVO": {
+     "sites": 534,
+     "com5g": 317
+    }
+   }
+  },
+  "MT": {
+   "sites": 2129,
+   "com5g": 886,
+   "operadoras": {
+    "CLARO": {
+     "sites": 842,
+     "com5g": 277
+    },
+    "TIM": {
+     "sites": 598,
+     "com5g": 198
+    },
+    "VIVO": {
+     "sites": 689,
+     "com5g": 411
+    }
+   }
+  },
+  "PA": {
+   "sites": 3300,
+   "com5g": 1902,
+   "operadoras": {
+    "AMAZONIA 5G": {
+     "sites": 11,
+     "com5g": 11
+    },
+    "CLARO": {
+     "sites": 942,
+     "com5g": 556
+    },
+    "TIM": {
+     "sites": 1151,
+     "com5g": 572
+    },
+    "VIVO": {
+     "sites": 1196,
+     "com5g": 763
+    }
+   }
+  },
+  "PB": {
+   "sites": 2082,
+   "com5g": 875,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 403,
+     "com5g": 243
+    },
+    "CLARO": {
+     "sites": 411,
+     "com5g": 201
+    },
+    "TIM": {
+     "sites": 489,
+     "com5g": 198
+    },
+    "VIVO": {
+     "sites": 779,
+     "com5g": 233
+    }
+   }
+  },
+  "PE": {
+   "sites": 4226,
+   "com5g": 2248,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 472,
+     "com5g": 247
+    },
+    "CLARO": {
+     "sites": 1044,
+     "com5g": 664
+    },
+    "TIM": {
+     "sites": 995,
+     "com5g": 599
+    },
+    "VIVO": {
+     "sites": 1715,
+     "com5g": 738
+    }
+   }
+  },
+  "PI": {
+   "sites": 1665,
+   "com5g": 704,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 202,
+     "com5g": 202
+    },
+    "CLARO": {
+     "sites": 415,
+     "com5g": 157
+    },
+    "TIM": {
+     "sites": 515,
+     "com5g": 139
+    },
+    "VIVO": {
+     "sites": 533,
+     "com5g": 206
+    }
+   }
+  },
+  "PR": {
+   "sites": 6620,
+   "com5g": 2948,
+   "operadoras": {
+    "CLARO": {
+     "sites": 1959,
+     "com5g": 902
+    },
+    "GIGA+": {
+     "sites": 6,
+     "com5g": 0
+    },
+    "SERCOMTEL": {
+     "sites": 44,
+     "com5g": 0
+    },
+    "TIM": {
+     "sites": 2538,
+     "com5g": 1036
+    },
+    "VIVO": {
+     "sites": 2073,
+     "com5g": 1010
+    }
+   }
+  },
+  "RJ": {
+   "sites": 10236,
+   "com5g": 7466,
+   "operadoras": {
+    "CLARO": {
+     "sites": 3184,
+     "com5g": 2367
+    },
+    "IEZ! TELECOM": {
+     "sites": 17,
+     "com5g": 17
+    },
+    "TIM": {
+     "sites": 3383,
+     "com5g": 2146
+    },
+    "VIVO": {
+     "sites": 3652,
+     "com5g": 2936
+    }
+   }
+  },
+  "RN": {
+   "sites": 2089,
+   "com5g": 936,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 559,
+     "com5g": 314
+    },
+    "CLARO": {
+     "sites": 397,
+     "com5g": 197
+    },
+    "TIM": {
+     "sites": 460,
+     "com5g": 201
+    },
+    "VIVO": {
+     "sites": 673,
+     "com5g": 224
+    }
+   }
+  },
+  "RO": {
+   "sites": 767,
+   "com5g": 381,
+   "operadoras": {
+    "AMAZONIA 5G": {
+     "sites": 5,
+     "com5g": 5
+    },
+    "CLARO": {
+     "sites": 309,
+     "com5g": 135
+    },
+    "TIM": {
+     "sites": 201,
+     "com5g": 102
+    },
+    "VIVO": {
+     "sites": 252,
+     "com5g": 139
+    }
+   }
+  },
+  "RR": {
+   "sites": 273,
+   "com5g": 185,
+   "operadoras": {
+    "CLARO": {
+     "sites": 88,
+     "com5g": 58
+    },
+    "TIM": {
+     "sites": 81,
+     "com5g": 58
+    },
+    "VIVO": {
+     "sites": 104,
+     "com5g": 69
+    }
+   }
+  },
+  "RS": {
+   "sites": 6951,
+   "com5g": 3089,
+   "operadoras": {
+    "CLARO": {
+     "sites": 2008,
+     "com5g": 805
+    },
+    "TIM": {
+     "sites": 2307,
+     "com5g": 687
+    },
+    "UNIFIQUE": {
+     "sites": 244,
+     "com5g": 236
+    },
+    "VIVO": {
+     "sites": 2392,
+     "com5g": 1361
+    }
+   }
+  },
+  "SC": {
+   "sites": 5045,
+   "com5g": 2434,
+   "operadoras": {
+    "CLARO": {
+     "sites": 1545,
+     "com5g": 642
+    },
+    "TIM": {
+     "sites": 1499,
+     "com5g": 649
+    },
+    "UNIFIQUE": {
+     "sites": 539,
+     "com5g": 456
+    },
+    "VIVO": {
+     "sites": 1462,
+     "com5g": 687
+    }
+   }
+  },
+  "SE": {
+   "sites": 1029,
+   "com5g": 520,
+   "operadoras": {
+    "BRISANET": {
+     "sites": 77,
+     "com5g": 56
+    },
+    "CLARO": {
+     "sites": 249,
+     "com5g": 125
+    },
+    "TIM": {
+     "sites": 329,
+     "com5g": 116
+    },
+    "VIVO": {
+     "sites": 374,
+     "com5g": 223
+    }
+   }
+  },
+  "SP": {
+   "sites": 24632,
+   "com5g": 15559,
+   "operadoras": {
+    "ALGAR": {
+     "sites": 91,
+     "com5g": 32
+    },
+    "AMAZONIA 5G": {
+     "sites": 7,
+     "com5g": 7
+    },
+    "CLARO": {
+     "sites": 7759,
+     "com5g": 4950
+    },
+    "TIM": {
+     "sites": 8323,
+     "com5g": 4489
+    },
+    "VIVO": {
+     "sites": 8452,
+     "com5g": 6081
+    }
+   }
+  },
+  "TO": {
+   "sites": 884,
+   "com5g": 280,
+   "operadoras": {
+    "AMAZONIA 5G": {
+     "sites": 3,
+     "com5g": 3
+    },
+    "CLARO": {
+     "sites": 395,
+     "com5g": 104
+    },
+    "TIM": {
+     "sites": 296,
+     "com5g": 85
+    },
+    "VIVO": {
+     "sites": 190,
+     "com5g": 88
+    }
+   }
+  }
+ }
+}

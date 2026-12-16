@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar de Sinal: antenas de celular perto de você</title>
+  <meta name="description" content="Veja as antenas de celular licenciadas pela Anatel perto de qualquer endereço do Brasil, por operadora e tecnologia (2G a 5G).">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <aside id="painel">
+    <header>
+      <h1>📡 Radar de Sinal</h1>
+      <p class="sub">Antenas de celular licenciadas pela Anatel perto de um endereço.</p>
+    </header>
+
+    <form id="busca">
+      <label for="q">CEP ou endereço</label>
+      <div class="linha">
+        <input id="q" name="q" placeholder="Ex.: 70040-010 ou Esplanada dos Ministérios, Brasília" autocomplete="off" required>
+        <button type="submit">Buscar</button>
+      </div>
+      <div class="linha acoes">
+        <button type="button" id="gps" class="sec">📍 Minha localização</button>
+        <span class="dica">ou clique no mapa</span>
+      </div>
+    </form>
+
+    <section id="filtros">
+      <h2>Filtros</h2>
+      <div id="f-tec" class="chips"></div>
+      <div id="f-op" class="chips"></div>
+      <label class="raio">Raio da análise: <strong id="raio-v">2 km</strong>
+        <input type="range" id="raio" min="0.5" max="5" step="0.5" value="2">
+      </label>
+    </section>
+
+    <section id="resultado" hidden>
+      <h2>Resultado</h2>
+      <p id="onde" class="onde"></p>
+      <div id="nota-geral"></div>
+      <table id="tabela">
+        <thead><tr><th>Operadora</th><th>Nota</th><th>Mais perto</th><th>Antenas no raio</th><th>Tecnologias</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="aviso">A nota é uma <b>estimativa</b> feita com a distância e a quantidade de antenas licenciadas. Não é medição de sinal: prédios, relevo e lotação da antena também contam.</p>
+    </section>
+
+    <section id="resumo-uf" hidden>
+      <h2 id="resumo-titulo">Resumo do estado</h2>
+      <div id="resumo-barras"></div>
+    </section>
+
+    <footer>
+      Dados: <a href="https://dados.gov.br/dados/conjuntos-dados/outorga-e-licenciamento---estaes-licenciadas" target="_blank" rel="noopener">Anatel – Estações Licenciadas (SMP)</a>,
+      atualizados em <span id="atualizado">—</span>.
+      CEP: <a href="https://brasilapi.com.br" target="_blank" rel="noopener">BrasilAPI</a>. Mapa e endereços: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.
+      <br><a href="https://github.com/ZayaConor/radar-de-sinal" id="repo" target="_blank" rel="noopener">Código no GitHub</a>
+    </footer>
+  </aside>
+
+  <main id="mapa" aria-label="Mapa"></main>
+  <div id="carregando" hidden>Carregando antenas…</div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
