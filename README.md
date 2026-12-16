@@ -2,13 +2,13 @@
 
 **Veja as antenas de celular perto de qualquer endereço do Brasil, por operadora e tecnologia (2G a 5G), com uma nota estimada do sinal.**
 
-**▶ Ver online: https://zayaconor.github.io/radar-de-sinal/**
+**▶ Ver online: https://gabriellpolicarpo.github.io/radar-de-sinal/**
 
 Digite um CEP ou endereço, use sua localização ou clique no mapa. O Radar mostra as antenas licenciadas pela Anatel ao redor, diz qual operadora deve funcionar melhor ali e quanto do estado já tem 5G.
 
 > Quem vai alugar um apartamento, abrir um escritório ou mudar de cidade não tem como saber se o celular vai pegar. A Anatel publica onde ficam todas as antenas, mas num CSV de 1 GB que ninguém abre. O Radar transforma esse arquivo num mapa que qualquer pessoa usa em 10 segundos.
 
-[![Radar de Sinal mostrando as antenas perto da QN 305 de Samambaia, com a nota de cada operadora](docs/capa.png)](https://zayaconor.github.io/radar-de-sinal/?cep=72305200)
+[![Radar de Sinal mostrando as antenas perto da QN 305 de Samambaia, com a nota de cada operadora](docs/capa.png)](https://gabriellpolicarpo.github.io/radar-de-sinal/?cep=72305200)
 
 ## O que ele faz
 
